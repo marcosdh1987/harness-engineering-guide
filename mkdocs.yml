@@ -105,6 +105,7 @@ nav:
           - State and continuity: en/concepts/state-and-continuity.md
           - Governance, skills and orchestration: en/concepts/governance-skills-automation-orchestration.md
           - Agentic architectures: en/concepts/agentic-architectures.md
+          - Proactive intelligence: en/patterns/proactive-intelligence.md
           - Five operational surfaces: en/concepts/five-operational-surfaces.md
       - Measure & Improve:
           - Overview: en/measure-and-improve/index.md
@@ -215,6 +216,7 @@ nav:
           - Estado y continuidad: es/concepts/state-and-continuity.md
           - Gobernanza, skills y orquestación: es/concepts/governance-skills-automation-orchestration.md
           - Arquitecturas agentic: es/concepts/agentic-architectures.md
+          - Inteligencia proactiva: es/patterns/proactive-intelligence.md
           - Cinco superficies operativas: es/concepts/five-operational-surfaces.md
       - Medir y Mejorar:
           - Visión general: es/medir-y-mejorar/index.md

@@ -33,7 +33,7 @@ flowchart TB
 | Engineering Delivery Observatory | Plano de medición de telemetría operacional y gateway | Una herramienta de vigilancia invasiva o un score único de productividad |
 | Harness Lab | Plano de evaluación para experimentos controlados, atribución y regresiones | Un dashboard de observabilidad de producción |
 
-`ml-langchain-agent` sigue siendo una referencia útil de runtime de producto (su repositorio todavía no es público). Está enlazado desde la navegación de Referencia, pero no es el centro conceptual de Harness Engineering.
+`ml-langchain-agent` sigue siendo una referencia útil de runtime de producto (su repositorio todavía no es público). Está enlazado desde la navegación de Referencia, pero no es el centro conceptual de Harness Engineering. Hay una instantánea pública e inicializada disponible como [`agent-starter-demo`](https://github.com/marcosdh1987/agent-starter-demo), descripta en la [página del runtime de producto](ml-langchain-agent/index.md#4-referencia-publica-agent-starter-demo).
 
 ## Adoptá de forma incremental
 

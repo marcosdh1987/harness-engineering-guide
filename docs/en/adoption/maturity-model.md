@@ -105,6 +105,47 @@ flowchart TB
 
 ---
 
+## Proactivity as a Maturity Dimension
+
+The six levels describe how well an organization governs, observes, and evaluates its harness. They do not say who starts the work. An organization at any level can run agents only on demand, or let some of them start on a schedule. Proactivity is therefore a **dimension that cuts across the levels**, not a seventh level and not a second ladder.
+
+> [!NOTE]
+> **Methodological Proposal**: the three axes below are a proposal of this guide, in the same spirit as the rest of the model. They describe [Proactive Intelligence](../patterns/proactive-intelligence.md) systems and are not an industry standard.
+
+"Proactive" hides three independent questions. Answer each one separately, per automation.
+
+| Axis | Question | From | To |
+|---|---|---|---|
+| **Initiative** | Who starts the work? | A person asks, in a session | A schedule, an event, or a condition starts it |
+| **Execution autonomy** | How far does a run go without a person in the loop? | Every step is supervised | The run completes unattended, up to its declared output |
+| **Action permissions** | What may the run change? | Read only | Write transient outputs, then propose changes, then execute pre-authorized actions inside stated limits |
+
+**A proactive system is not necessarily authorized to act autonomously.** The axes move independently:
+
+| Example | Initiative | Execution autonomy | Action permissions |
+|---|---|---|---|
+| Interactive coding session with shell access | On demand | Supervised | Broad (edits files, runs commands) |
+| Scheduled digest delivered as a draft | Scheduled | Unattended | Read sources, write a transient output |
+| Ticket-to-PR pipeline ([Gated Delegation](../patterns/gated-delegation.md)) | On demand (a person writes the ticket) | Unattended until review | Writes a branch; the merge stays human |
+| Event-triggered proposal to update a record | Event-driven | Unattended up to the proposal | Proposal only; a person applies it |
+
+High initiative with narrow permissions is a common and safe combination. Raising initiative never raises permissions by implication: each increase on any axis is a separate, recorded decision.
+
+### What Each Axis Requires From the Levels
+
+The existing levels act as prerequisites. This table is a guide recommendation, not a measured threshold.
+
+| Before you raise | The harness should already be at | Because |
+|---|---|---|
+| Initiative (scheduled or event-driven runs) | Level 2, Governed | Triggers, sources, and off switches must be versioned and reviewable |
+| Execution autonomy (unattended runs) | Level 3, Observable | Nobody is watching the run, so the run record is the only witness |
+| Action permissions beyond proposals, in unattended runs | Level 4, Evaluated | A pre-authorized action needs evidence that it behaves correctly, not confidence |
+| Any of the three, continuously | Level 5 | Failures of unattended runs feed the same regression loop as any other agent failure |
+
+A reference implementation may publish its own finer scale. The [`company-brain-template`](https://github.com/marcosdh1987/company-brain-template/blob/main/docs/proactive/README.md) documents six proactivity levels for a knowledge brain, from a passive brain to bounded and governed autonomy. That scale is specific to that template and combines these axes for one kind of system. It does not replace the levels on this page.
+
+---
+
 !!! note "Assessing maturity honestly"
     Two rules keep a maturity assessment from becoming a brochure. First, at Levels 4-5 the working unit is the **experiment** (a stated question, declared arms, a mode that licenses its conclusion (see [The Three Questions](../evaluation/the-three-questions.md)), not the individual run. Second, the assessment itself stays **human and evidence-backed**: a level claimed above "governed" should point at concrete runs and experiments, and a dimension without evidence is reported as *unknown*, never scored by intuition) the methodology applies to evaluating your own maturity too.
 
@@ -113,3 +154,4 @@ flowchart TB
 - Learn how to **[Build an Internal Evaluation Suite](internal-evaluation-suite.md)**.
 - Understand the **[Agent Failure → Regression Case](failures-to-regression-cases.md)** loop.
 - Explore **[Continuous Harness Improvement](continuous-harness-improvement.md)**.
+- Read the **[Proactive Intelligence](../patterns/proactive-intelligence.md)** pattern before scheduling an agent.

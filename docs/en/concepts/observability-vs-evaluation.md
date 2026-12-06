@@ -40,6 +40,73 @@ Process telemetry reveals empirical patterns: an expensive workflow, a repeated 
 
 However, observational telemetry does not prove that a model, skill, or rule caused a specific outcome. Concluding that "AI caused a cycle time reduction" from observational telemetry commits a post hoc fallacy. Observability yields descriptive associations, not causal proof.
 
+## Four observability planes: a proposed taxonomy
+
+"Observability" covers signals with different owners, sensitivity, and collection points. Treating them as one stream leads to dashboards that mix questions, or to a collector that gathers more content than anyone intended. This guide proposes four planes.
+
+!!! note "Evidence level: guide recommendation"
+    The four planes are a taxonomy proposed by this guide to organize responsibilities. They are not an established industry standard. Each plane builds on existing practices (usage accounting at a gateway, execution tracing, delivery flow metrics, job run records), and the examples are technology-neutral.
+
+```mermaid
+flowchart LR
+    P1["1. AI infrastructure<br/>gateways · models · cost"]
+    P2["2. Agent runtime<br/>runs · steps · tools"]
+    P3["3. Engineering delivery<br/>work units · flow"]
+    P4["4. Proactive automation<br/>triggers · outcomes · feedback"]
+    P1 & P2 & P3 & P4 --> J["Shared join keys<br/>project · run · work unit"]
+    J --> Q["Candidate patterns<br/>for evaluation"]
+```
+
+### Responsibilities and representative metrics
+
+| Plane | Question it answers | Representative metrics |
+| --- | --- | --- |
+| **1. AI infrastructure** | Are models and gateways available, fast, and affordable? | Request volume, latency, error and rate-limit rates, token usage, cost per project, model mix, cache hit rate |
+| **2. Agent runtime** | What did one agent run do, step by step? | Steps and tool calls per run, tool error rate, stop reasons, escalations, run duration, tokens per run, budget or safety limits reached |
+| **3. Engineering delivery** | How does work flow from start to delivered change? | Work units, cycle time, verification pass rate, activity windows, AI usage as an attribution dimension |
+| **4. Proactive automation** | What ran without being asked, and was it worth it? | Runs by outcome (delivered, nothing to report, degraded, failed, skipped), source availability, signals observed versus delivered, model calls per run, duplicates suppressed, feedback distribution, time to human response |
+
+Plane 3 is the [Engineering Delivery Observatory](../measure-and-improve/engineering-delivery-observatory.md). Plane 4 is the record that the [Proactive Intelligence](../patterns/proactive-intelligence.md) pattern depends on: nobody watches an unattended run, so its run record is the only witness.
+
+### Correlation identifiers
+
+The planes stay useful together only if a few stable keys join them. Prefer identifiers of work and of executions, not of people.
+
+| Plane | Primary identifiers | Joins to other planes through |
+| --- | --- | --- |
+| 1. AI infrastructure | Request identifier, model identifier, project key alias | Project slug; run identifier passed as request metadata |
+| 2. Agent runtime | Run identifier, thread or session identifier, trace identifier, parent run identifier | Run identifier; project slug |
+| 3. Engineering delivery | Project slug, work unit identifier, commit, pull request number | Project slug; work unit identifier |
+| 4. Proactive automation | Automation identifier, trigger identifier, run identifier, idempotency key, signal identifier | Run identifier; project slug |
+
+Two keys do most of the work: a **canonical project slug**, already described in the Observatory pattern, and a **run identifier** that an agent or automation attaches to the model requests it makes. With those two, the cost of a scheduled automation can be read from plane 1 without plane 4 ever recording a prompt.
+
+### Privacy considerations
+
+Sensitivity differs by plane, so a single capture policy for all four is either too permissive or too blind.
+
+| Plane | Safe by default | Exclude or restrict |
+| --- | --- | --- |
+| 1. AI infrastructure | Counts, durations, tokens, cost, model names | Prompts and completions |
+| 2. Agent runtime | Structure of a run: steps, tool names, statuses, timings | Message and tool content. If captured for debugging, redact it, truncate it, keep it local, and expire it quickly |
+| 3. Engineering delivery | Process events and aggregates | Source code, diffs, ticket text, per-person rankings |
+| 4. Proactive automation | Automation name, time, outcome, status of each source | Anything read from the sources: subjects, names, figures, message text |
+
+Plane 2 is the one that most easily captures content, and plane 4 reads the most sensitive sources (mail, calendars, chat). Both deserve an explicit capture level rather than an implicit default. The principle of the Observatory applies to all four: measure the process without observing the content.
+
+### Centralized versus distributed collection
+
+| Plane | Natural collection point | Reasonable default |
+| --- | --- | --- |
+| 1. AI infrastructure | A gateway is already a choke point | Centralized |
+| 2. Agent runtime | Each runtime emits its own traces | Local first; export to a shared collector as an explicit opt-in |
+| 3. Engineering delivery | Many repositories, one question | Emitter-only clients in each repository, one central collector |
+| 4. Proactive automation | Each automation runtime | A local, content-free run log; export only aggregates |
+
+Centralizing gives cross-project comparison and one retention and access policy, at the price of concentrating data and adding a dependency. Distributing keeps data near its owner and works offline, at the price of fragmented views and schemas that drift. A workable rule: **centralize content-free aggregates, keep content-bearing traces local**, and make any export a visible, reversible setting.
+
+As a reference fact, the public [`agent-starter-demo`](https://github.com/marcosdh1987/agent-starter-demo) illustrates the local-first default for planes 2 and 3: its run inspector (a proof of concept) records executions locally with a configurable capture level, its delivery telemetry emitter is disabled by default and ships no backend, and its README lists OpenTelemetry export as designed, not built.
+
 ## Evaluation: Does It Work Better?
 
 Evaluation executes reproducible test cases under controlled conditions, varying one parameter while holding the prompt, environment, and inputs constant. The [Harness Lab](../reference-implementation/ai-agentic-harness-lab/index.md) runs:

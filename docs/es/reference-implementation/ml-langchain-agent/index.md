@@ -100,3 +100,31 @@ El agente expone una interfaz FastAPI estandarizada:
 - Sus agentes internos de programación están gobernados por `CLAUDE.md`, `AGENTS.md` y `OPENCODE.md`.
 
 En resumen: **`ml-python-base` gobierna cómo se programa el agente, mientras que `ml-langchain-agent` gobierna cómo se ejecuta el agente en producción.**
+
+---
+
+## 4. Referencia pública: `agent-starter-demo`
+
+El repositorio del template todavía no es público. Hay una instantánea pública e inicializada disponible como [`agent-starter-demo`](https://github.com/marcosdh1987/agent-starter-demo): un proyecto generado a partir del template y luego preparado como repositorio independiente, que no necesita acceso al template ni a ningún servicio privado.
+
+Usalo para inspeccionar en código real los patrones de runtime de esta página. Leelo como una instantánea, no como el template: su propia documentación indica que los mecanismos exclusivos del template descriptos arriba, como `make init` y la elección de blueprint, no forman parte de él. Instala un único grafo, el bucle de herramientas sin crítico, y conserva sin conectar las piezas de reflexión.
+
+Su README etiqueta cada capacidad con su propia madurez. Lo siguiente se puede verificar ahí:
+
+| Capacidad | Estado declarado por el repositorio |
+| --- | --- |
+| Grafo del agente guiado por el stop reason del proveedor, con un `escalate` terminal | Estable |
+| Contrato de herramientas tipado, con taxonomía de errores y válvula de seguridad | Estable |
+| Memoria de conversación con `thread_id`, reanudación y `fork()` | Estable |
+| Contrato de servicio: `/health`, `/capabilities`, `/invoke` | Estable; la API no tiene autenticación |
+| Reglas de capas verificadas por un test que recorre el AST | Verificadas en el gate de calidad |
+| Servidores MCP y agentes pares como herramientas | Opcional, deshabilitado por defecto |
+| Automatización de navegador (solo lectura) | Opcional, dependencia extra |
+| Inspector local de corridas, skills de runtime | Prueba de concepto |
+| Emisor de telemetría de delivery | Opcional, deshabilitado por defecto, sin backend incluido |
+| Tracing con OpenTelemetry, corridas programadas y proactivas | Diseñado, no construido |
+
+Dos lecciones de ese repositorio están documentadas en otras partes de esta guía:
+
+- Su preparación mostró que [la inicialización es una migración](../../patterns/drift-control.md#la-inicializacion-es-una-migracion): un proyecto generado debe validarse de forma independiente de su template.
+- Su decisión propuesta sobre el scheduler (ADR-0013) es la referencia, del lado del runtime, del patrón de [Inteligencia proactiva](../../patterns/proactive-intelligence.md).

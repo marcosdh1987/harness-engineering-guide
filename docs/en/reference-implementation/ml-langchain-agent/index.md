@@ -100,3 +100,31 @@ The agent exposes a standardized FastAPI interface:
 - Its internal coding agents are governed by `CLAUDE.md`, `AGENTS.md`, and `OPENCODE.md`.
 
 In short: **`ml-python-base` governs how the agent code is engineered, while `ml-langchain-agent` governs how the agent executes at runtime.**
+
+---
+
+## 4. Public Reference: `agent-starter-demo`
+
+The template repository is not public yet. A public, initialized snapshot of it is available as [`agent-starter-demo`](https://github.com/marcosdh1987/agent-starter-demo): a project generated from the template and then prepared as a standalone repository that needs no access to the template or to any private service.
+
+Use it to inspect the runtime patterns on this page in real code. Read it as a snapshot, not as the template: its own documentation states that template-only mechanisms described above, such as `make init` and the choice of blueprint, are not part of it. It installs one graph, the tool loop without a critic, and keeps the reflection building blocks unwired.
+
+Its README labels each capability with its own maturity. The following can be verified there:
+
+| Capability | Status declared by the repository |
+| --- | --- |
+| Agent graph driven by the provider's stop reason, with a terminal `escalate` | Stable |
+| Typed tool contract with an error taxonomy and a safety valve | Stable |
+| Conversation memory with `thread_id`, resume, and `fork()` | Stable |
+| Service contract: `/health`, `/capabilities`, `/invoke` | Stable; the API is unauthenticated |
+| Layer rules enforced by an AST-walking test | Enforced in the quality gate |
+| MCP servers and peer agents as tools | Optional, off by default |
+| Browser automation (read-only) | Optional, extra dependency |
+| Local run inspector, runtime skills | Proof of concept |
+| Delivery telemetry emitter | Optional, off by default, no backend included |
+| OpenTelemetry tracing, scheduled and proactive runs | Designed, not built |
+
+Two lessons from that repository are documented elsewhere in this guide:
+
+- Preparing it showed that [initialization is a migration](../../patterns/drift-control.md#initialization-is-a-migration): a generated project must be validated independently of its template.
+- Its proposed scheduler decision (ADR-0013) is the runtime-side reference for the [Proactive Intelligence](../../patterns/proactive-intelligence.md) pattern.
