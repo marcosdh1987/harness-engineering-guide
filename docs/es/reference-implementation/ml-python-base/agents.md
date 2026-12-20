@@ -2,10 +2,10 @@
 
 > [!NOTE]
 > **Contenido generado**: Esta página se genera automáticamente a partir del snapshot de la plantilla.
-> - **Commit de referencia**: [68ed781](https://github.com/marcosdh1987/ml-python-base/commit/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8) en la rama `main`
-> - **Última sincronización**: `2026-11-21T15:48:55.766010Z`
+> - **Commit de referencia**: [6eab195](https://github.com/marcosdh1987/ml-python-base/commit/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6) en la rama `main`
+> - **Última sincronización**: `2026-12-20T03:43:33.209259Z`
 > - **Artefactos de referencia**:
->   - [.github/agents/](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/.github/agents/)
+>   - [.github/agents/](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/.github/agents/)
 > *Nota: Este es un resumen de estudio e índice. La implementación y gobernanza autoritativas permanecen en el repositorio de origen.*
 ## Roles de agentes gobernados
 
@@ -15,12 +15,12 @@ La implementación de referencia define personas de agentes especializados bajo 
 
 | Persona del agente | Ruta de configuración | Enlace de GitHub |
 |---|---|---|
-| `orchestrator` | `.github/agents/orchestrator.md` | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/.github/agents/orchestrator.md) |
-| `reviewer` | `.github/agents/reviewer.md` | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/.github/agents/reviewer.md) |
-| `documenter` | `.github/agents/documenter.md` | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/.github/agents/documenter.md) |
-| `tester` | `.github/agents/tester.md` | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/.github/agents/tester.md) |
-| `planner` | `.github/agents/planner.md` | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/.github/agents/planner.md) |
-| `implementer` | `.github/agents/implementer.md` | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/.github/agents/implementer.md) |
+| `tester` | `.github/agents/tester.md` | [Link](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/.github/agents/tester.md) |
+| `documenter` | `.github/agents/documenter.md` | [Link](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/.github/agents/documenter.md) |
+| `implementer` | `.github/agents/implementer.md` | [Link](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/.github/agents/implementer.md) |
+| `planner` | `.github/agents/planner.md` | [Link](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/.github/agents/planner.md) |
+| `reviewer` | `.github/agents/reviewer.md` | [Link](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/.github/agents/reviewer.md) |
+| `orchestrator` | `.github/agents/orchestrator.md` | [Link](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/.github/agents/orchestrator.md) |
 
 ### Roles y capacidades de los agentes
 

@@ -2,12 +2,12 @@
 
 > [!NOTE]
 > **Generated content**: This page is automatically generated from the template snapshot.
-> - **Reference Commit**: [68ed781](https://github.com/marcosdh1987/ml-python-base/commit/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8) on branch `main`
-> - **Last Synced**: `2026-11-21T15:48:55.766010Z`
+> - **Reference Commit**: [6eab195](https://github.com/marcosdh1987/ml-python-base/commit/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6) on branch `main`
+> - **Last Synced**: `2026-12-20T03:43:33.209259Z`
 > - **Reference Artifacts**:
->   - [skills-lock.json](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/skills-lock.json)
->   - [src/ml_python_base/skills_sync/](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/src/ml_python_base/skills_sync/)
->   - [docs/skills-management.md](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/docs/skills-management.md)
+>   - [skills-lock.json](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/skills-lock.json)
+>   - [src/ml_python_base/skills_sync/](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/src/ml_python_base/skills_sync/)
+>   - [docs/skills-management.md](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/docs/skills-management.md)
 > *Note: This is a study summary and index. The authoritative implementation and governance remain in the source repository.*
 ## Preventing Configuration Drift
 

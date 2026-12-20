@@ -2,10 +2,10 @@
 
 > [!NOTE]
 > **Contenido generado**: Esta página se genera automáticamente a partir del snapshot de la plantilla.
-> - **Commit de referencia**: [68ed781](https://github.com/marcosdh1987/ml-python-base/commit/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8) en la rama `main`
-> - **Última sincronización**: `2026-11-21T15:48:55.766010Z`
+> - **Commit de referencia**: [6eab195](https://github.com/marcosdh1987/ml-python-base/commit/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6) en la rama `main`
+> - **Última sincronización**: `2026-12-20T03:43:33.209259Z`
 > - **Artefactos de referencia**:
->   - [.claude/hooks/](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/.claude/hooks/)
+>   - [.claude/hooks/](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/.claude/hooks/)
 > *Nota: Este es un resumen de estudio e índice. La implementación y gobernanza autoritativas permanecen en el repositorio de origen.*
 ## Hooks como guardrails de calidad
 
@@ -15,8 +15,8 @@ Los hooks son scripts ejecutables que se activan automáticamente en puntos clav
 
 | Nombre del Hook | Ruta de destino | Propósito | Enlace |
 |---|---|---|---|
-| `stop_nudge.sh` | `.claude/hooks/stop_nudge.sh` | Advierte al desarrollador sobre drift o cambios sin confirmar cuando la sesion queda inactiva | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/.claude/hooks/stop_nudge.sh) |
-| `session_start.sh` | `.claude/hooks/session_start.sh` | Realiza comprobaciones de configuracion del entorno, estado de bloqueo local y drift sin confirmar | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/.claude/hooks/session_start.sh) |
+| `stop_nudge.sh` | `.claude/hooks/stop_nudge.sh` | Advierte al desarrollador sobre drift o cambios sin confirmar cuando la sesion queda inactiva | [Link](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/.claude/hooks/stop_nudge.sh) |
+| `session_start.sh` | `.claude/hooks/session_start.sh` | Realiza comprobaciones de configuracion del entorno, estado de bloqueo local y drift sin confirmar | [Link](https://github.com/marcosdh1987/ml-python-base/blob/6eab195e1e5039e6eea24ea0feda8f9eae66cfe6/.claude/hooks/session_start.sh) |
 
 ### Ajustes de configuración e integraciones
 
