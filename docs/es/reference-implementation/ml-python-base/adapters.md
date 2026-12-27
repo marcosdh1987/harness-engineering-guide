@@ -2,14 +2,14 @@
 
 > [!NOTE]
 > **Contenido generado**: Esta página se genera automáticamente a partir del snapshot de la plantilla.
-> - **Commit de referencia**: [68ed781](https://github.com/marcosdh1987/ml-python-base/commit/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8) en la rama `main`
-> - **Última sincronización**: `2026-11-21T15:48:55.766010Z`
+> - **Commit de referencia**: [f682a44](https://github.com/marcosdh1987/ml-python-base/commit/f682a44fd916428d7fcf24e4fef5b062f4fa0314) en la rama `main`
+> - **Última sincronización**: `2026-12-27T04:25:26.727809Z`
 > - **Artefactos de referencia**:
->   - [adapters/](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/adapters/)
->   - [CLAUDE.md](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/CLAUDE.md)
->   - [OPENCODE.md](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/OPENCODE.md)
->   - [AGENTS.md](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/AGENTS.md)
->   - [.github/copilot-instructions.md](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/.github/copilot-instructions.md)
+>   - [adapters/](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/adapters/)
+>   - [CLAUDE.md](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/CLAUDE.md)
+>   - [OPENCODE.md](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/OPENCODE.md)
+>   - [AGENTS.md](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/AGENTS.md)
+>   - [.github/copilot-instructions.md](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/.github/copilot-instructions.md)
 > *Nota: Este es un resumen de estudio e índice. La implementación y gobernanza autoritativas permanecen en el repositorio de origen.*
 ## Composición de adaptadores
 
@@ -27,11 +27,11 @@ Cada adaptador se compone de dos regiones distintas:
 
 | Nombre del adaptador / plantilla | Ruta | Herramienta de destino | Enlace |
 |---|---|---|---|
-| `registry.toml` | `adapters/registry.toml` | Multiple | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/adapters/registry.toml) |
-| `template: skills_catalog.md.j2` | `adapters/templates/skills_catalog.md.j2` | Multiple | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/adapters/templates/skills_catalog.md.j2) |
-| `template: claude.md.j2` | `adapters/templates/claude.md.j2` | Claude Code | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/adapters/templates/claude.md.j2) |
-| `template: opencode.md.j2` | `adapters/templates/opencode.md.j2` | OpenCode | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/adapters/templates/opencode.md.j2) |
-| `template: _skills_block.j2` | `adapters/templates/_skills_block.j2` | Multiple | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/adapters/templates/_skills_block.j2) |
-| `template: agents.md.j2` | `adapters/templates/agents.md.j2` | Codex | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/adapters/templates/agents.md.j2) |
-| `template: gemini.md.j2` | `adapters/templates/gemini.md.j2` | Antigravity | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/adapters/templates/gemini.md.j2) |
-| `template: copilot.md.j2` | `adapters/templates/copilot.md.j2` | GitHub Copilot | [Link](https://github.com/marcosdh1987/ml-python-base/blob/68ed7816a2e312d6ec65167b30e3e24dc6d8c5f8/adapters/templates/copilot.md.j2) |
+| `registry.toml` | `adapters/registry.toml` | Multiple | [Link](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/adapters/registry.toml) |
+| `template: skills_catalog.md.j2` | `adapters/templates/skills_catalog.md.j2` | Multiple | [Link](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/adapters/templates/skills_catalog.md.j2) |
+| `template: agents.md.j2` | `adapters/templates/agents.md.j2` | Codex | [Link](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/adapters/templates/agents.md.j2) |
+| `template: claude.md.j2` | `adapters/templates/claude.md.j2` | Claude Code | [Link](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/adapters/templates/claude.md.j2) |
+| `template: copilot.md.j2` | `adapters/templates/copilot.md.j2` | GitHub Copilot | [Link](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/adapters/templates/copilot.md.j2) |
+| `template: _skills_block.j2` | `adapters/templates/_skills_block.j2` | Multiple | [Link](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/adapters/templates/_skills_block.j2) |
+| `template: gemini.md.j2` | `adapters/templates/gemini.md.j2` | Antigravity | [Link](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/adapters/templates/gemini.md.j2) |
+| `template: opencode.md.j2` | `adapters/templates/opencode.md.j2` | OpenCode | [Link](https://github.com/marcosdh1987/ml-python-base/blob/f682a44fd916428d7fcf24e4fef5b062f4fa0314/adapters/templates/opencode.md.j2) |
